@@ -1,0 +1,8 @@
+<input id="codeInput" placeholder="Enter 12-digit code">
+<button onclick="redirect()">Submit</button>
+<script>
+  function redirect() {
+    const code = document.getElementById("codeInput").value.trim();
+    window.location.href = `/api/download?code=${code}`;
+  }
+</script>
