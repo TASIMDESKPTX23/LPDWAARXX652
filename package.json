@@ -1,0 +1,20 @@
+{
+  "name": "password-protected-file-download",
+  "version": "1.0.0",
+  "description": "Password-protected file download website with 7-day expiration",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "file-download",
+    "password-protected",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
